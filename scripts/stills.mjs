@@ -18,6 +18,7 @@ const shots = [
   { name: 'paths', second: 1122, box: [870, 107, 240, 108] },
   { name: 'truth', second: 1066, box: [271, 386, 650, 161] },
   { name: 'call', second: 789 },
+  { name: 'quota', second: 799, box: [302, 342, 970, 118] },
   { name: 'parents', second: 1165 },
   { name: 'delete', second: 1179 }
 ]
