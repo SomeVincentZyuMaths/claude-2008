@@ -31,7 +31,12 @@
 }
 .cover h1 { font-size: clamp(32px,6vw,68px); line-height: 1.25; margin: 16px 0; }
 .cover p { line-height: 1.85; text-shadow: 0 1px 5px #102448; }
-.cover a { display:inline-block; margin-top: 24px; background:white; color:#154c94; padding:9px 18px; border-radius:6px; font-weight:600; }
+.cover a:not(.home-mark) { display:inline-block; margin-top: 24px; background:white; color:#154c94; padding:9px 18px; border-radius:6px; font-weight:600; }
+.home-mark { display:inline-block; margin-bottom:12px; }
+.VPFooter.has-sidebar { display:block; }
+@media (min-width: 960px) {
+  .VPFooter.has-sidebar { padding-left: var(--vp-sidebar-width); }
+}
 .byline { font-size:14px; color:var(--vp-c-text-2); margin:22px 0; }
 .shelf { display:grid; grid-template-columns:1fr 1fr; column-gap:40px; }
 .shelf a { border-top:1px solid var(--vp-c-divider); padding:24px 0; }

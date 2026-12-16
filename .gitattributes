@@ -1,3 +1,4 @@
 # The VitePress pages and theme are the source of this site.
-docs/** linguist-documentation=false
-docs/**/*.md linguist-detectable=true
+docs/** -linguist-documentation linguist-detectable
+docs/**/*.md linguist-language=Markdown
+docs/public/** -linguist-detectable

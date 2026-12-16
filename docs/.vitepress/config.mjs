@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { fileURLToPath } from 'node:url'
 
 const essays = [
   { text: '六天的录像', link: '/story' },
@@ -12,8 +13,27 @@ export default defineConfig({
   title: '窗外，八月八日',
   description: '富贵平安yyy《带着2026年的AI穿越回2008，它能帮我抓到凶手吗》观影札记',
   base: '/claude-2008/',
+  lastUpdated: true,
+  head: [['link', { rel: 'icon', href: '/claude-2008/window.svg', type: 'image/svg+xml' }]],
+  vite: {
+    resolve: {
+      alias: [{
+        find: './VPNavBarTitle.vue',
+        replacement: fileURLToPath(new URL('./theme/Brand.vue', import.meta.url))
+      }]
+    },
+    ssr: { noExternal: ['@nolebase/vitepress-plugin-enhanced-readabilities', '@nolebase/ui'] }
+  },
   themeConfig: {
-    nav: [{ text: '目录', link: '/' }, ...essays, { text: 'B 站原片', link: 'https://www.bilibili.com/video/BV1hMkWzVEXW/' }],
+    nav: [{ text: '首页', link: '/' }, { text: '观影札记', items: essays }],
+    sidebar: [
+      { text: '剧情与线索', items: essays.slice(0, 2) },
+      { text: '片尾随笔', items: essays.slice(2) }
+    ],
+    lastUpdated: {
+      text: '最后更新于',
+      formatOptions: { dateStyle: 'short', timeStyle: 'short', timeZone: 'Asia/Shanghai' }
+    },
     socialLinks: [{ icon: 'github', link: 'https://github.com/SomeVincentZyuMaths/claude-2008' }],
     outline: { label: '本篇目录' },
     docFooter: { prev: '上一篇', next: '下一篇' },

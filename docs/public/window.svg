@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <title>窗外，八月八日</title>
+  <g stroke="white" stroke-width="3.5" stroke-linejoin="round">
+    <path fill="#fa571f" d="M17 10Q35 3 55 11L47 47Q27 39 9 46Z"/>
+    <path fill="#79ba17" d="M55 11Q74 19 92 12L84 48Q66 55 47 47Z"/>
+    <path fill="#1484ed" d="M9 46Q27 39 47 47L39 84Q20 76 2 83Z"/>
+    <path fill="#ffb80c" d="M47 47Q66 55 84 48L76 85Q58 92 39 84Z"/>
+  </g>
+  <circle cx="47" cy="47" r="26" fill="#fffaf2"/>
+  <path fill="#d65f37" transform="translate(47 47)" d="M-3-7L-7-21L-3-22L0-8L5-20L9-19L4-6L16-14L19-10L7-3L22-4L22 0L8 1L20 8L17 12L5 5L12 18L8 20L2 7L1 22L-4 21L-3 8L-11 19L-15 16L-6 5L-20 10L-22 6L-8 1L-22-2L-21-6L-7-3L-17-14L-14-17Z"/>
+</svg>

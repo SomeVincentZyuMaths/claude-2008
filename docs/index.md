@@ -1,10 +1,12 @@
 ---
 layout: page
+sidebar: false
 title: 观影札记
 ---
 
 <main class="reader">
   <section class="cover">
+    <a class="home-mark" href="https://www.bilibili.com/video/BV1hMkWzVEXW/" target="_blank" rel="noopener"><img src="/window.svg" alt="观看 B 站原片" width="72" height="72"></a>
     <p>2008 年 8 月 8 日　星期五</p>
     <h1>窗外，八月八日</h1>
     <p>下午三点四十四分，一笔救命钱汇进医院。<br>晚上八点，桌面右下角弹出一条新闻。</p>

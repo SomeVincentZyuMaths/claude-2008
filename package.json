@@ -8,6 +8,10 @@
     "preview": "vitepress preview docs"
   },
   "devDependencies": {
+    "@nolebase/vitepress-plugin-enhanced-readabilities": "2.18.2",
     "vitepress": "1.6.4"
+  },
+  "overrides": {
+    "@nolebase/ui": "2.18.2"
   }
 }
