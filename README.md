@@ -1,9 +1,9 @@
 # 窗外，八月八日
 
-[![哔哩哔哩 · 观看原片](https://img.shields.io/badge/哔哩哔哩-观看原片%20BV1hMkWzVEXW-FB7299?style=for-the-badge&logo=bilibili&logoColor=white)](https://www.bilibili.com/video/BV1hMkWzVEXW/)
+[![哔哩哔哩 · 观看原片](https://img.shields.io/badge/哔哩哔哩-观看原片-FB7299?style=for-the-badge&logo=bilibili&logoColor=white)](https://www.bilibili.com/video/BV1hMkWzVEXW/)
 [![阅读观影札记](https://img.shields.io/badge/GitHub%20Pages-阅读观影札记-1854A1?style=for-the-badge&logo=github)](https://somevincentzyumaths.github.io/claude-2008/)
 
-富贵平安yyy《带着2026年的AI穿越回2008，它能帮我抓到凶手吗》非官方观影札记，含完整剧透。
+富贵平安yyy《带着2026年的AI穿越回2008，它能帮我抓到凶手吗》（[BV1hMkWzVEXW](https://www.bilibili.com/video/BV1hMkWzVEXW/)）非官方观影札记，含完整剧透。
 
 - [六天的录像](https://somevincentzyumaths.github.io/claude-2008/story.html) · 重排时间线，追查录像中断的十四秒。
 - [账号停用之后](https://somevincentzyumaths.github.io/claude-2008/claude.html) · 对照片中提示和 Anthropic 公开资料。
