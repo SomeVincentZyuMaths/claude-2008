@@ -16,7 +16,7 @@ title: 观影札记
   <nav class="shelf" aria-label="文章目录">
     <a href="./story.html"><small>剧情复盘</small><strong>六天的录像</strong><p>从相机停录的十四秒，到医院收到的三十二万元。把故事按发生的顺序重新看一遍。</p></a>
     <a href="./claude.html"><small>银幕与现实</small><strong>账号停用之后</strong><p>Claude 为什么先替他算完最后一道题？从一行英文提示读到现实中的使用政策。</p></a>
-    <a href="./evening.html"><small>片尾随笔 · 窗里</small><strong>晚上八点</strong><p>开幕式开始了。那对刚卖掉房子的夫妻，今晚坐在哪里看电视？</p></a>
-    <a href="./hope.html"><small>片尾随笔 · 窗外</small><strong>同一个梦想</strong><p>假如把故事倒回下午五点以前，还有一通电话来得及打。</p></a>
+    <a href="./evening.html"><small>片尾随笔 · 谁付了代价</small><strong>晚上八点</strong><p>母亲得救了。可为什么替她付手术费的，偏偏是那对刚刚失去孩子的父母？</p></a>
+    <a href="./hope.html"><small>片尾随笔 · 我们能为彼此做什么</small><strong>同一个梦想</strong><p>我为母亲获救而高兴，也敬佩那对坚持追问的父母。他们想守住的，都是一家人寻常的明天。</p></a>
   </nav>
 </main>
